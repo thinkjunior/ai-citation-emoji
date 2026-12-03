@@ -74,7 +74,7 @@ If this script makes your everyday AI reading cleaner, you can buy me a coffee â
 
 | PayPal (international) |
 | :---: |
-| <img src="./assets/Buy Me a Coffe-qrcode.png" alt="PayPal QR code" width="220"> |
+| <img src="./assets/paypal-reward.png" alt="PayPal QR code" width="220"> |
 
 ðŸ’³ **PayPal payment link**: <https://www.paypal.com/ncp/payment/VF6N5778N4J6J>
 
