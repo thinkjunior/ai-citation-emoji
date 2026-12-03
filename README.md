@@ -60,11 +60,23 @@ python tests/playwright_smoke.py
 
 ## ☕ 打赏支持 / Support
 
+**中文**
+
 如果这个脚本改善了你的日常AI阅读体验，欢迎请作者喝杯咖啡支持持续适配各平台改版：
 
 | 微信赞赏码 (WeChat) | 支付宝收款码 (Alipay) |
 | :---: | :---: |
 | <img src="./assets/wechat-reward.png" alt="微信赞赏码" width="220"> | <img src="./assets/alipay-reward.jpg" alt="支付宝收款码" width="220"> |
+
+**English**
+
+If this script makes your everyday AI reading cleaner, you can buy me a coffee — pay any amount you like with a card, Apple Pay, or your PayPal balance.
+
+| PayPal (international) |
+| :---: |
+| <img src="./assets/Buy Me a Coffe-qrcode.png" alt="PayPal QR code" width="220"> |
+
+💳 **PayPal payment link**: <https://www.paypal.com/ncp/payment/VF6N5778N4J6J>
 
 ---
 
